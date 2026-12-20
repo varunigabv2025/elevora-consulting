@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elevora Consulting</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img width="43" height="46" src="assets/mark.svg" alt=""><span><b data-copy="brand"></b><small data-copy="specialty"></small></span></a>
+<nav id="links" aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+<a class="btn dark" href="#contact">Let’s Talk <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section id="home">
+<div class="art"></div>
+<div class="wrap"><div class="hero">
+<div class="tag" data-copy="label"></div>
+<h1><span data-copy="headline"></span><br><em data-copy="emphasis"></em></h1>
+<p data-copy="intro"></p>
+<div class="actions"><a class="btn" href="#contact"><span data-copy="action"></span><i aria-hidden="true">↗</i></a>
+<a class="more" href="#services">Explore Services <i aria-hidden="true">↓</i></a></div>
+</div></div></section>
+<section id="services" class="wrap pad"><div class="tag">Our expertise</div>
+<h2 data-copy="servicesTitle"></h2><div id="cards"></div></section>
+<section id="about"><div class="wrap pad split"><div><div class="tag">About us</div><h2 data-copy="aboutTitle"></h2></div>
+<div><p data-copy="about"></p><p data-copy="approach"></p><a class="more" href="#contact">Talk to us <i>↗</i></a></div></div></section>
+<section id="contact" class="wrap pad split">
+<div><div class="tag">Free consultation</div><h2 data-copy="bookingTitle"></h2><p data-copy="bookingNote"></p></div>
+<form method="post">
+<label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
+<label>Business name<input name="business" autocomplete="organization" required maxlength="150"></label>
+<label>Work email<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+<label>Service<select name="service" required><option value="">Select a service</option></select></label>
+<label>Preferred date<input type="date" name="date" required></label>
+<label>Preferred time (IST)<input type="time" name="time" required></label>
+<label class="wide">Requirements<textarea name="requirements" rows="4" required maxlength="3000" placeholder="What would you like to discuss?"></textarea></label>
+<button class="btn wide" type="submit">Request Consultation <i aria-hidden="true">↗</i></button>
+<div class="wide" role="status"></div>
+</form></section>
+</main>
+<footer><div class="wrap bar"><a href="#home" class="brand"></a><small>© <span id="year"></span> <span data-copy="brand"></span> <span data-copy="specialty"></span></small><a href="#home">Back to top ↑</a></div></footer>
+</body></html>

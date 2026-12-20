@@ -20,5 +20,5 @@ const content = {
   bookingTitle: "Let’s talk about your business.",
   bookingNote: "Tell us what you’re working on and suggest a time for a free consultation. We’ll follow up by email to confirm availability.",
   // Paste the public Formspree endpoint here. Never enter a password or private key.
-  endpoint: ""
+  endpoint: "https://formspree.io/f/xwlbrvpj"
 };
